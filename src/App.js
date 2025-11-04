@@ -1,14 +1,13 @@
-import logo from './logo.svg';
-import './App.css';
-import { useState, usestate} from "react"; 
-import Main from './Main';
-function App() {
-const {todo, setTodo} = useState([]);
+import logo from "./logo.svg";
+import "./App.css";
+import { useState } from "react";
+import Main from "./Main";
 
+function App() {
 
   return (
     <>
-    <Main/>
+      <Main />
     </>
   );
 }
